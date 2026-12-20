@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UckSine | Sana Özel Sinema & Dizi Rehberi</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-crimson">
+
+    <div class="ambient-bg"></div>
+    <div class="film-grain"></div>
+
+    <!-- ÇOKLU SAHNE GEÇİŞ KATMANLARI -->
+    <div class="fx-curtain" id="fxCurtain">
+        <div class="curtain-half left"></div>
+        <div class="curtain-half right"></div>
+    </div>
+    <div class="fx-book" id="fxBook">
+        <div class="book-page"><span>“Her büyük roman, beyaz perdede yeniden doğar...”</span></div>
+    </div>
+    <div class="fx-cyber" id="fxCyber">
+        <div class="scan-line"></div>
+        <div class="cyber-text">EVREN KOORDİNATLARI YÜKLENİYOR...</div>
+    </div>
+    <div class="fx-shutter" id="fxShutter"></div>
+    <div class="fx-iris" id="fxIris"></div>
+
+    <header class="top-bar">
+        <div class="logo" id="logoBtn">Uck<span>Sine</span></div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+            <button id="soundToggleBtn" class="theme-pill" style="cursor: pointer;">🔊 Ses Açık</button>
+            <div class="theme-pill" id="themeLabel">🎬 Sinema Salonu Atmosferi</div>
+        </div>
+    </header>
+
+    <main id="hero-screen" class="screen active">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="badge">✦ Kişisel Sinema Küratörün</div>
+                <h1 class="serif-title">Ne İzleyeceğine Hâlâ Karar Veremedin mi?</h1>
+                <p>
+                    Web sitemize hoş geldin sevgili dostum! Dur bir dakika... Yüzündeki bu kararsızlık ifadesi de ne? 
+                    Evet, anladım. Karşımda; dijital platformların tam olarak ne istediğini sormadan önüne kocaman 
+                    bir film ve dizi yığını koymasından sıkılmış, hâlâ ne izleyeceğine karar veremeyen biri duruyor. 
+                    Hiç dert etme, gel şu mevzuyu hemen çözelim!
+                </p>
+                <button class="cta-button" id="startBtn">
+                    <span>Mevzuyu Hemen Çözelim</span>
+                    <span class="arrow">→</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <section id="mood-screen" class="screen">
+        <div class="mood-section">
+            <div class="section-header">
+                <h2 class="serif-title">Şu An Hangi Ruh Haline Daha Yakınsın?</h2>
+                <p>Atmosferini seç; her kapı seni farklı bir ses ve sinema dünyasına götürecek.</p>
+            </div>
+            <div class="mood-grid" id="mood-grid"></div>
+        </div>
+    </section>
+
+    <section id="wizard-screen" class="screen">
+        <div class="wizard-section">
+            <div class="wizard-box" id="wizard-box"></div>
+            <div class="back-link" id="backToMoodsBtn">← Ruh hali seçimine geri dön</div>
+        </div>
+    </section>
+
+    <section id="results-screen" class="screen">
+        <div class="results-section" id="results-container"></div>
+    </section>
+
+    <footer class="site-footer">
+        UckSine • Bu platform TMDB API kullanmaktadır ancak TMDB tarafından onaylanmamış veya sertifikalandırılmamıştır.
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
