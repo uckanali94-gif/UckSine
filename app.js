@@ -215,17 +215,17 @@ function triggerTransition(fxType, callback, soundMoodId = null) {
 }
 
 const moods = [
-    { id: 'comedy', fx: 'curtain', title: 'Kafam dağılsın, bolca güleyim', desc: 'Günün yorgunluğunu unutturacak absürt durumlar ve keskin mizah.', img: 'img/komedi.png.png', genres: '35' },
-    { id: 'twist', fx: 'shutter', title: 'Beynim yansın, ters köşe olayım', desc: 'Finalinde koltuktan fırlatacak, kurgusu zekice örülmüş şok edici hikâyeler.', img: 'img/terskose.png.png', genres: '53,9648' },
-    { id: 'thriller', fx: 'shutter', title: 'Gerilimden koltuğa yapışayım', desc: 'Her sahnesinde nabzını yükselten, tekinsiz ve nefes kesen bir atmosfer.', img: 'img/gerilim.png.png', genres: '53,27' },
-    { id: 'philosophy', fx: 'iris', title: 'Zihnim açılsın, sorgulayayım', desc: 'Varoluş, ahlak, gerçeklik ve insan doğası üzerine derin felsefi anlatılar.', img: 'img/platon.png.png', genres: '18' },
-    { id: 'documentary', fx: 'iris', title: 'Yeni şeyler öğreneyim, ufkum genişlesin', desc: 'Bilim, tarih, doğa ve gerçek insan hikâyeleriyle dolu ufuk açıcı yapımlar.', img: 'img/belgesel.png.png', genres: '99' },
-    { id: 'mystery', fx: 'shutter', title: 'İpuçlarını birleştireyim, bulmaca çözeyim', desc: 'Katil kim sorusunun peşinde, adım adım çözülen karanlık gizemler.', img: 'img/gizem.png.png', genres: '9648,80' },
-    { id: 'gourmet', fx: 'iris', title: 'Sinema gurmesiyim, klasik & sanat arıyorum', desc: 'Sürreal anlatımlar, tek mekân başyapıtları ve sinema tarihine damga vurmuş kült eserler.', img: 'img/lynch.png.png', genres: '18' },
-    { id: 'action', fx: 'curtain', title: 'Nabzım yükselsin, saf aksiyon olsun', desc: 'Yüksek tempo, kusursuz koreografiler ve bir an bile düşmeyen adrenalin.', img: 'img/aksiyon.png.png', genres: '28,12' },
-    { id: 'drama', fx: 'iris', title: 'İçime işlesin, biraz duygusallaşayım', desc: 'Kalbe dokunan insan hikâyeleri, melankoli ve unutulmaz duygusal derinlik.', img: 'img/dram.png.png', genres: '18,10749' },
-    { id: 'scifi_fantasy', fx: 'cyber', title: 'Gerçeklikten kopayım, başka evrene gideyim', desc: 'Büyülü dünyalar, orta çağ efsaneleri veya uzak galaksilerle kusursuz bir kaçış.', img: 'img/distopik.png.png', genres: '14,878' },
-    { id: 'literature', fx: 'book', title: 'Sayfalardan beyaz perdeye: Kitap uyarlamaları', desc: 'Usta yazarların kaleminden sinemaya aktarılan, edebi gücü yüksek hikâyeler.', img: 'img/camus.png.png', genres: '18' }
+    { id: 'comedy', fx: 'curtain', title: 'Kafam dağılsın, bolca güleyim', desc: 'Günün yorgunluğunu unutturacak absürt durumlar ve keskin mizah.', img: 'komedi.png.png', genres: '35' },
+    { id: 'twist', fx: 'shutter', title: 'Beynim yansın, ters köşe olayım', desc: 'Finalinde koltuktan fırlatacak, kurgusu zekice örülmüş şok edici hikâyeler.', img: 'terskose.png.png', genres: '53,9648' },
+    { id: 'thriller', fx: 'shutter', title: 'Gerilimden koltuğa yapışayım', desc: 'Her sahnesinde nabzını yükselten, tekinsiz ve nefes kesen bir atmosfer.', img: 'gerilim.png.png', genres: '53,27' },
+    { id: 'philosophy', fx: 'iris', title: 'Zihnim açılsın, sorgulayayım', desc: 'Varoluş, ahlak, gerçeklik ve insan doğası üzerine derin felsefi anlatılar.', img: 'platon.png.png', genres: '18' },
+    { id: 'documentary', fx: 'iris', title: 'Yeni şeyler öğreneyim, ufkum genişlesin', desc: 'Bilim, tarih, doğa ve gerçek insan hikâyeleriyle dolu ufuk açıcı yapımlar.', img: 'belgesel.png.png', genres: '99' },
+    { id: 'mystery', fx: 'shutter', title: 'İpuçlarını birleştireyim, bulmaca çözeyim', desc: 'Katil kim sorusunun peşinde, adım adım çözülen karanlık gizemler.', img: 'gizem.png.png', genres: '9648,80' },
+    { id: 'gourmet', fx: 'iris', title: 'Sinema gurmesiyim, klasik & sanat arıyorum', desc: 'Sürreal anlatımlar, tek mekân başyapıtları ve sinema tarihine damga vurmuş kült eserler.', img: 'lynch.png.png', genres: '18' },
+    { id: 'action', fx: 'curtain', title: 'Nabzım yükselsin, saf aksiyon olsun', desc: 'Yüksek tempo, kusursuz koreografiler ve bir an bile düşmeyen adrenalin.', img: 'aksiyon.png.png', genres: '28,12' },
+    { id: 'drama', fx: 'iris', title: 'İçime işlesin, biraz duygusallaşayım', desc: 'Kalbe dokunan insan hikâyeleri, melankoli ve unutulmaz duygusal derinlik.', img: 'dram.png.png', genres: '18,10749' },
+    { id: 'scifi_fantasy', fx: 'cyber', title: 'Gerçeklikten kopayım, başka evrene gideyim', desc: 'Büyülü dünyalar, orta çağ efsaneleri veya uzak galaksilerle kusursuz bir kaçış.', img: 'distopik.png.png', genres: '14,878' },
+    { id: 'literature', fx: 'book', title: 'Sayfalardan beyaz perdeye: Kitap uyarlamaları', desc: 'Usta yazarların kaleminden sinemaya aktarılan, edebi gücü yüksek hikâyeler.', img: 'camus.png.png', genres: '18' }
 ];
 
 function getQuestionsForMood(moodId) {
